@@ -1,4 +1,20 @@
-# Weather Report
+# Weather Report ☀️🌧️
+
+A web application that delivers real-time, location-based weather data.
+
+🔗 **Live Demo**: [https://hptinapeng.github.io/weather-report/](https://hptinapeng.github.io/weather-report/)
+
+## 👥 Authors
+* **Tina** & **Anaiah**
+
+## 🛠️ Tech Stack
+* **Frontend**: JavaScript (ES6+), HTML5, CSS3
+* **Backend Proxy**: Node.js / Express (Deployed on Render)
+* **Deployment**: GitHub Pages
+
+## ℹ️ Note on API Response
+The backend proxy is hosted on Render's free tier. If the app hasn't been accessed recently, the initial load or weather search may take 30–50 seconds while the server wakes up.
+
 
 ## Skills Assessed
 
